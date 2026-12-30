@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GunsLaw — Serveur Minecraft 1.20.1</title>
+<style>
+  body{margin:0;background:#14100c;color:#e8dcc4;font-family:Verdana,Geneva,sans-serif}
+  header{background:linear-gradient(#2b2118,#14100c);padding:48px 20px 32px;text-align:center;border-bottom:4px solid #c9973f}
+  h1{margin:0;font-size:56px;letter-spacing:2px;color:#f2c14e;text-shadow:3px 3px 0 #000}
+  .tag{color:#b8a888;margin-top:8px}
+  .ip{display:inline-block;margin-top:20px;background:#000;border:2px solid #c9973f;padding:10px 22px;font-family:monospace;font-size:20px;color:#7ee787;cursor:pointer}
+  main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+  h2{color:#f2c14e;border-bottom:2px solid #3a2e1e;padding-bottom:6px;margin-top:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:#1e1812;border:1px solid #3a2e1e;padding:16px}
+  .card b{color:#fff}
+  .blue{color:#5b8def}.red{color:#e5534b}.gold{color:#f2c14e}
+  table{width:100%;border-collapse:collapse}
+  td,th{border:1px solid #3a2e1e;padding:8px;text-align:left}
+  th{background:#2b2118;color:#f2c14e}
+  code{background:#000;padding:2px 6px;color:#7ee787}
+  footer{text-align:center;color:#8a7a5c;padding:24px;border-top:1px solid #3a2e1e}
+</style>
+</head>
+<body>
+<header>
+  <h1>👑 GunsLaw</h1>
+  <p class="tag">Soldat ou Chef ? Serveur Minecraft Java 1.20.1 — armes TACZ, arène style CS2</p>
+  <div class="ip" onclick="navigator.clipboard.writeText('GunsLaw.aternos.me');this.textContent='Copié !'">GunsLaw.aternos.me</div>
+  <p class="tag">Clique sur l'IP pour la copier</p>
+</header>
+<main>
+  <h2>Le principe</h2>
+  <p>Tu spawnes dans la ville-lobby, invincible. Tu achètes tes armes, tu fais tes quêtes, puis tu pars en match : <span class="blue">bleus</span> contre <span class="red">rouges</span>, premier à 3 manches. Chaque victoire te donne des <span class="gold">couronnes</span> — c'est avec ça que tu montes de rang, de Soldat Bronze jusqu'à Master.</p>
+  <h2>Modes de jeu</h2>
+  <div class="grid">
+    <div class="card"><b>1v1</b><br>Duel contre un autre joueur, premier à 3 manches.</div>
+    <div class="card"><b>1v1 vs Bot</b><br>Pas d'adversaire ? Le bot s'en occupe.</div>
+    <div class="card"><b>5v5</b><br>1 Chef + 4 Soldats par équipe. Il faut être Chef (400 couronnes) pour mener une équipe.</div>
+    <div class="card"><b>5v5 vs Bots</b><br>Toi + 4 bots bleus contre 5 bots rouges.</div>
+  </div>
+  <h2>Rangs</h2>
+  <table>
+    <tr><th>Rang</th><th>Couronnes</th><th>Arme offerte à la montée</th></tr>
+    <tr><td>Soldat Bronze</td><td>0</td><td>—</td></tr>
+    <tr><td>Soldat Argent</td><td>50</td><td>Kriss Vector, P320 ou M1911</td></tr>
+    <tr><td>Soldat Or</td><td>120</td><td>UMP45, M870 ou Desert Eagle</td></tr>
+    <tr><td>Soldat Diamant</td><td>250</td><td>AK-47, M4A1 ou M16A4</td></tr>
+    <tr><td class="red"><b>Chef</b></td><td>400</td><td>Mitrailleuse M249, PKM ou SCAR-L</td></tr>
+    <tr><td class="gold"><b>Master</b></td><td>800</td><td>Minigun, AA-12 ou P90</td></tr>
+  </table>
+  <p>L'arme de rang est aléatoire parmi celles que tu n'as pas encore.</p>
+  <h2>Les monnaies</h2>
+  <div class="grid">
+    <div class="card"><b class="gold">Pièces</b><br>Pour la boutique d'armes classique et rafraîchir tes quêtes (100 pièces).</div>
+    <div class="card"><b style="color:#d18df0">Pièces d'amélioration</b><br>+50 en victoire, +20 en défaite. Viseurs, silencieux, chargeurs étendus, lasers, munitions spéciales… 29 accessoires.</div>
+    <div class="card"><b class="red">Pièces d'arme</b><br>+30 en victoire, +10 en défaite. Pour les 55 armes additionnelles : AWP, RPG-7, SPAS-12, MP5, Kar98…</div>
+  </div>
+  <h2>Pass et quêtes</h2>
+  <p>Le pass a 20 niveaux, débloqués avec l'XP des quêtes et des parties. Débloquer une arme ne la donne pas : ça donne le droit de l'acheter. 7 quêtes par jour (kills, victoires, parties), jusqu'à 1 450 XP, et tu peux les rafraîchir pour 100 pièces.</p>
+  <h2>Captures</h2>
+  <div class="grid">
+    <div class="card" style="text-align:center;padding:48px 16px;color:#8a7a5c">Capture de la ville-lobby<br>(à venir)</div>
+    <div class="card" style="text-align:center;padding:48px 16px;color:#8a7a5c">Capture de l'arène<br>(à venir)</div>
+    <div class="card" style="text-align:center;padding:48px 16px;color:#8a7a5c">Capture d'un match<br>(à venir)</div>
+  </div>
+  <h2>Comment rejoindre</h2>
+  <p>Minecraft Java <b>1.20.1</b> avec Forge et le mod <b>Timeless and Classics Zero (TACZ)</b>, même version que le serveur. IP : <code>GunsLaw.aternos.me</code>. Le menu s'affiche tout seul à la connexion, tout se fait en cliquant dans le chat.</p>
+</main>
+<footer>GunsLaw — fait par AlphaRocket35 · Version actuelle du datapack : 6.7</footer>
+</body>
+</html>
